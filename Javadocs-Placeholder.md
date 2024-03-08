@@ -497,3 +497,331 @@
      *
      * @param photoRef The StorageReference for the location where the image will be stored.
      */
+
+-----------------------FirebaseAttendeeManager---------------------
+/**
+ * The FirebaseAttendeeManager class is responsible for managing the attendees data in Firebase.
+ * <p>
+ * This class provides methods to submit an attendee to Firebase, get all attendees for a specific event, get all attendees, and clear all attendees.
+ *
+ * @version 1.0
+ * @see FirebaseFirestore
+ * @see CollectionReference
+ * @see Attendee
+ */
+/**
+     * Default constructor that initializes the Firestore instance and the collection reference.
+     */
+/**
+     * Constructor that takes a Firestore instance as a parameter.
+     *
+     * @param db the Firestore instance
+     */
+/**
+     * Submits an attendee to Firebase.
+     *
+     * @param attendee the attendee to be submitted
+     */
+/**
+     * Fetches all attendees for a specific event from Firebase.
+     *
+     * @param eventID the ID of the event
+     * @return a task that represents the asynchronous operation of fetching the attendees
+     */
+/**
+     * Fetches all attendees from Firebase.
+     *
+     * @return a task that represents the asynchronous operation of fetching the attendees
+     */
+/**
+     * Clears all attendees from Firebase.
+     */
+
+--------------------------------Geolocation---------------------------
+/**
+ * Represents a geographical location with a unique identifier, latitude, and longitude coordinates.
+ * Instances of this class are used to store and retrieve location information for events, users, or other entities.
+ *
+ * <p>The geolocation is defined by a unique identifier ({@code geolocationID}) and corresponding
+ * latitude ({@code xcoord}) and longitude ({@code ycoord}) coordinates.
+ *
+ * @see Event
+ * @see User
+ */
+/**
+     * Constructs a new Geolocation instance with the specified unique identifier, latitude, and longitude coordinates.
+     *
+     * @param geolocationID The unique identifier for the geolocation.
+     * @param xcoord        The latitude coordinate of the geolocation.
+     * @param ycoord        The longitude coordinate of the geolocation.
+     */
+
+--------------------------HomeScreenActivity------------------------
+/**
+ * HomeScreenActivity is the main activity for the home screen of the attendees' app.
+ * It displays event details, such as the event poster, location, and additional notifications.
+ *
+ * This activity includes functionality to fetch event details and notifications from
+ * the Firestore database and display them on the home screen.
+ *
+ * The class uses a specific event ID, obtained by the getEventIdForHomeScreen() method,
+ * to fetch details for the home screen. The fetched details include the event name, location,
+ * event poster, and notifications, which are displayed using various UI elements such as
+ * TextViews, ImageViews, and a RecyclerView.
+ *
+ * @author hrithick
+ * @version 1.0
+ */
+/**
+     * Called when the activity is first created.
+     * Initializes UI elements and fetches event details and notifications.
+     *
+     * @param savedInstanceState The saved state of the activity.
+     */
+/**
+     * Fetches event details and notifications from Firestore.
+     *
+     * @param eventId The ID of the event to fetch details for.
+     */
+/**
+     * Retrieves the event ID for the home screen.
+     *
+     * @return The event ID for the home screen.
+     */
+/**
+     * Displays the image associated with the given image ID in the specified ImageView.
+     *
+     * @param imageID The ID of the image to display.
+     * @param imgView The ImageView to display the image.
+     */
+
+-------------------------InitialPageActivity---------------------
+/**
+ * The InitialPageActivity class represents the initial screen of the application,
+ * where users are directed based on their roles (attendee, organizer, or guest).
+ * <p>
+ * This class handles user authentication and navigation to relevant screens
+ * based on the user's information stored in the Firestore database.
+ * <p>
+ * Note: This class assumes the existence of layout resources such as R.layout.container_initial_page.
+ * @author hrithick
+ * @version 1.0
+ */
+/**
+     * Called when the activity is first created. Initializes UI components,
+     * sets up Firestore references, and checks user information for navigation.
+     *
+     * @param savedInstanceState A Bundle containing the activity's previously saved state.
+     */
+
+---------------------MainActivity-------------------
+/**
+ * MainActivity serves as the main entry point for the application. It initializes and manages
+ * the connection to Firestore, retrieves and updates event and user data, and populates corresponding
+ * data lists for display.
+ *
+ * <p>The class utilizes Firestore's addSnapshotListener to keep the local eventDataList and userDataList
+ * updated with real-time changes in the "events" and "users" collections. The fetched data is stored in
+ * Event and User objects, respectively.
+ *
+ * <p>Important Note: The class assumes the presence of specific fields in the Firestore documents such as
+ * "organizationName," "eventName," "eventPosterID," "description," "geolocation," "qrCodeBrowse," "qrCodeIn,"
+ * "AttendLimit," "eventDate," "location" for events, and "name," "profilePicID," "phone," "email," "userId," "userType"
+ * for users. Make sure the Firestore schema aligns with these assumptions.
+ *
+ * @see Event
+ * @see User
+ */
+/**
+     * Initializes the activity, sets up Firestore connections, and registers listeners to keep
+     * the local data lists updated with changes in the "events" and "users" collections.
+     *
+     * @param savedInstanceState A Bundle object containing the activity's previously saved state, or null if unavailable.
+     */
+/**
+         * Called when there is a change in the "events" collection in Firestore. Updates the local eventDataList
+         * with the latest event data fetched from the Firestore database.
+         *
+         * @param querySnapshots A snapshot of the "events" collection containing the updated event data.
+         * @param error          An exception that occurred during the event listener execution, if any.
+         *                      If null, no errors occurred.
+         *
+         * @see Event
+         */
+/**
+         * Called when there is a change in the "users" collection in Firestore. Updates the local userDataList
+         * with the latest user data fetched from the Firestore database.
+         *
+         * @param querySnapshots A snapshot of the "users" collection containing the updated user data.
+         * @param error          An exception that occurred during the event listener execution, if any.
+         *                      If null, no errors occurred.
+         *
+         * @see User
+         */
+/**
+     * This function adds a user to the database
+     * @param id The id of the user
+     * @param user The contents of the user (all variables from user class)
+     */
+ /**
+     * This function deletes a user from the database
+     * @param id The id of the user to be deleted
+     */
+/**
+     * This function adds an event to the database
+     * @param id The id of the event to be added
+     * @param event The contents of the event (all variables from event class)
+     */
+/**
+     * This function deletes an event from the database
+     * @param id The id of the event to be deleted
+     */
+
+
+------------------------NotificationsAdapter------------------
+/**
+ * Adapter class for managing the display of notification items in a RecyclerView.
+ * This adapter is designed to work with a list of notification messages and bind them to
+ * corresponding views in the RecyclerView.
+ *
+ * <p>The adapter extends RecyclerView.Adapter and is responsible for creating ViewHolder
+ * instances, binding data to the views, and determining the total number of items in the list.
+ *
+ * @see android.support.v7.widget.RecyclerView.Adapter
+ * @see android.support.v7.widget.RecyclerView.ViewHolder
+ */
+/**
+     * Constructs a new NotificationsAdapter with the given context and a list of notification messages.
+     *
+     * @param context      The context in which the adapter is created.
+     * @param notifications The list of notification messages to be displayed.
+     */
+/**
+     * Called when the RecyclerView needs a new ViewHolder for creating a notification item view.
+     *
+     * @param parent   The ViewGroup into which the new View will be added.
+     * @param viewType The type of the new View, as defined by getItemViewType(int).
+     * @return A new ViewHolder that holds a View of the given view type.
+     */
+/**
+     * Called to display the data at the specified position. This method updates the contents
+     * of the ViewHolder to reflect the notification message at the given position.
+     *
+     * @param holder   The ViewHolder which should be updated to represent the contents of the
+     *                 item at the given position in the data set.
+     * @param position The position of the item within the adapter's data set.
+     */
+/**
+     * Returns the total number of items in the data set held by the adapter.
+     *
+     * @return The total number of items in the data set.
+     */
+/**
+     * ViewHolder class representing each notification item view in the RecyclerView.
+     */
+/**
+         * Constructs a new ViewHolder to hold a notification item view.
+         *
+         * @param itemView The view representing the notification item.
+         */
+
+-----------------------OrgSendNotificationsActivity----------------------
+/**
+ * Activity for organizers to send notifications related to a specific event.
+ * This activity allows organizers to post notifications for attendees of a particular event,
+ * providing details such as notification type and information.
+ *
+ * <p>The class includes methods to initialize UI components, handle notification posting,
+ * and fetch event details and notifications from Firestore.
+ *
+ * @see AppCompatActivity
+ */
+/**
+     * Called when the activity is first created. Initializes the activity's UI,
+     * sets click listeners, and handles notification posting when the "Post" button is clicked.
+     *
+     * @param savedInstanceState A Bundle containing the activity's previously saved state, if any.
+     *                           If null, this is the first time the activity is being created.
+     * @see AppCompatActivity#onCreate(Bundle)
+     */
+/**
+             * Handles the click event when the "Post" button is clicked.
+             * Invokes the initialization of UI components and triggers the posting of the entered notification.
+             *
+             * @param v The View that was clicked (in this case, the "Post" button).
+             * @see View.OnClickListener#onClick(View)
+             */
+/**
+     * Initializes the UI components such as notification type and information fields.
+     */
+/**
+     * Posts the entered notification by fetching event details and updating the notifications list in Firestore.
+     */
+/**
+     * Fetches event details and notifications from Firestore, adds the new notification, and updates the Firestore document.
+     *
+     * @param eventID           The ID of the event to which the notification is related.
+     * @param notificationType The type of the notification (e.g., announcement, update).
+     * @param notificationInfo Additional information or details about the notification.
+     */
+
+------------------------------QRGenerator---------------------
+/**
+ * QRGenerator is a class responsible for generating QR codes from the given input string.
+ * It utilizes the ZXing library to create a QR code encoded with the provided data.
+ */
+/**
+     * Generates a QR code as a Bitmap image based on the input string, width, and height.
+     *
+     * @param basestring The string to be encoded into the QR code.
+     * @param width      The width (in pixels) of the resulting QR code image.
+     * @param height     The height (in pixels) of the resulting QR code image.
+     * @return A Bitmap representing the generated QR code or a fallback Bitmap with minimal size
+     *         in case of a WriterException during QR code generation.
+     * @see MultiFormatWriter
+     * @see BitMatrix
+     * @see BarcodeEncoder
+     */
+----------------------ScanQRActivity------------------
+/**
+ * ScanQRActivity is an Android activity responsible for scanning QR codes using the ZXing library.
+ * It includes functionality to initiate the QR code scanner, capture scan results, and display
+ * scanned content on the UI.
+ */
+/**
+     * Initializes the activity and sets up UI elements.
+     *
+     * @param savedInstanceState A Bundle containing the activity's previously saved state, or null
+     *                           if the activity is being started for the first time.
+     */
+/**
+     * Handles the result of the QR code scanning operation.
+     *
+     * @param requestCode The integer request code originally supplied to startActivityForResult().
+     * @param resultCode  The integer result code returned by the child activity.
+     * @param data        An Intent representing the result of the QR code scanning operation.
+     */
+
+--------------------------User------------------
+/**
+     * Parameterized constructor to create a User instance with specified attributes.
+     *
+     * @param name         The name of the user.
+     * @param profilePicID The ID associated with the user's profile picture.
+     * @param phone        The phone number of the user.
+     * @param email        The email address of the user.
+     * @param userId       The unique identifier for the user.
+     * @param userType     The type of the user (e.g., "organizer" or "attendee").
+     */
+
+-------------------UserEditProfileActivity--------------------
+/**
+ * UserEditProfileActivity allows users to edit their profile information, including name, phone, and email.
+ * It provides a user interface for updating the user's details and saves the changes to the Firebase Firestore database.
+ */
+/**
+	 * Initializes the activity and sets up the UI elements.
+	 *
+	 * @param savedInstanceState A Bundle containing the activity's previously saved state, or null
+	 *                           if the activity is being started for the first time.
+	 */
