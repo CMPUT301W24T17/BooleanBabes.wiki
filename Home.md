@@ -26,10 +26,10 @@ CRC Card:
 https://github.com/CMPUT301W24T17/BooleanBabes/tree/hrithick/doc/CRC%20cards
 
 MockUP:
-
+https://github.com/CMPUT301W24T17/BooleanBabes/blob/main/doc/UI%20%2B%20storyboards/Story_Board-compressed.pdf
 
 Storyboard:
-
+https://github.com/CMPUT301W24T17/BooleanBabes/blob/main/doc/UI%20%2B%20storyboards/UI_mockup.pdf-compressed.pdf
 
 Sprint Planning:
 https://github.com/CMPUT301W24T17/BooleanBabes/blob/main/doc/UI%20%2B%20storyboards/SPRINT%20PLANNING.pdf
