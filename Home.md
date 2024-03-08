@@ -23,9 +23,9 @@ Meeting Notes:
 > Mohaimin is working on cleaning and ensuring the integrated parts are formatted
 
 CRC Card:
-
+https://github.com/CMPUT301W24T17/BooleanBabes/tree/hrithick/doc/CRC%20cards
 
 MockUP:
 
 
-Storyboard
+Storyboard:
