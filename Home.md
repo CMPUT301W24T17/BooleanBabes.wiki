@@ -26,17 +26,17 @@ Meeting Notes:
 > Discussion on how to demo midpoint checkup
  --> sequence of things to show: 
      Part 1: 
-       1. Show initial homepage
-       2. Create Event --> upload poster
-       3. Show Event Homepage --> QR Code + Send Notifications
-       4. Show Attendee Scan QR Code
-       5. Show Scroll able Event List
-       6. Attendee sign up to event
+1.        Show initial homepage
+2.        Create Event --> upload poster
+3.        Show Event Homepage --> QR Code + Send Notifications
+4.        Show Attendee Scan QR Code
+5.        Show Scroll able Event List
+6.        Attendee sign up to event
 
      Part 2:
-       1. Creating new User/Edit + enable notif + enable geo + upload profpic
-       2. view attendees --> list of attendees
-       3. Attendee view event info
+1.        Creating new User/Edit + enable notif + enable geo + upload profpic
+1.        view attendees --> list of attendees
+1.        Attendee view event info
 
 CRC Card:
 https://github.com/CMPUT301W24T17/BooleanBabes/tree/hrithick/doc/CRC%20cards
