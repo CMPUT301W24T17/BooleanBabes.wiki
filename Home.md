@@ -29,7 +29,7 @@ Meeting Notes:
 1.        Show initial homepage (02.06.01)
 2.        Create Event --> upload poster (01.04.01, 01.01.01)
 3.        Show Event Homepage --> QR Code + Send Notifications (01.07.01, 01.06.01, 01.03.01)
-4.        Show Attendee Scan QR Code (02.02.01
+4.        Show Attendee Scan QR Code (02.02.01)
 5.        Show Scroll able Event List (02.09.01, 04.04.01)
 6.        Attendee sign up to event (02.07.01)
 
