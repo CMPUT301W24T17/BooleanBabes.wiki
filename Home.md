@@ -38,6 +38,14 @@ Meeting Notes:
 1.        view attendees --> list of attendees (01.10.01, 04.05.01, 01.02.01)
 1.        Attendee view event info (02.08.01, 02.04.01)
 
+* 14th/March/24
+> mohaimin Fix navigations for attendee and connect attendee user stories
+> hritick Fix merge conflicts with hritick and aizaz branch
+> omar Starting admin user stories
+> sand Creating utility classes for firebase actions
+> matahir Fix attendee edit + user attendee merge conflicts
+
+
 CRC Card:
 https://github.com/CMPUT301W24T17/BooleanBabes/tree/hrithick/doc/CRC%20cards
 
