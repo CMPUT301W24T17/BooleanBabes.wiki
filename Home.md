@@ -59,4 +59,4 @@ Sprint Planning:
 https://github.com/CMPUT301W24T17/BooleanBabes/blob/main/doc/UI%20%2B%20storyboards/SPRINT%20PLANNING.pdf
 
 UML Diagram:
-https://github.com/CMPUT301W24T17/BooleanBabes/blob/main/doc/UI%20%2B%20storyboards/updatedUML.pdf
+https://github.com/CMPUT301W24T17/BooleanBabes/blob/main/doc/UML%20Diagram/UML%20Diagram.pdf
